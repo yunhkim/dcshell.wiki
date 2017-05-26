@@ -6,4 +6,4 @@ Welcome to the dcshell wiki!
 
 * [How to get data](https://github.com/yunhkim/dcshell/wiki/How-to-get-data) including running time, volume loss, weighted average fatness
 
-* [Getting figures and data](https://github.com/yunhkim/dcshell/wiki/Making-figures-and-data) created with the proposed DC-shell method in the paper
+* [Figures and data](https://github.com/yunhkim/dcshell/wiki/Making-figures-and-data) created with the proposed DC-shell method in the paper
