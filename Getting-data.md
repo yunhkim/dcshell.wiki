@@ -1,10 +1,13 @@
 Running time, volume loss, weighted average fatness can be obtained from this program.
 
-### Getting running time,
+### Getting running time
 
-### Getting volume loss,
 
-### Getting weighted average fatness,
+### Getting volume loss
+
+
+### Getting weighted average fatness
+
 * To check the fatness data for every iteration,
   
   1. Set the "iteration" in Simplify & Remesh Hulls and maximum volume increase.
