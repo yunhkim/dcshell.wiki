@@ -1,8 +1,8 @@
 Running time, volume loss, weighted average fatness can be obtained from this program.
 
-### To get running time,
+### Getting running time,
 
-### To get volume loss,
+### Getting volume loss,
 
 ### Getting weighted average fatness,
 * To check the fatness data for every iteration,
