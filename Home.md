@@ -1,6 +1,6 @@
 Welcome to the dcshell wiki!
 
-* Functions in the provided code
+* [Functions](https://github.com/yunhkim/dcshell/wiki/Functions) in the provided code
 
 * [How to get DC-shell](https://github.com/yunhkim/dcshell/wiki/How-to-get-DC-shell) created by the least-squares fit (LSF), the support vector machine (SVM), and the exact volume computation method 
 
