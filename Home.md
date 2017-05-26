@@ -1,6 +1,6 @@
 Welcome to the dcshell wiki!
 
-* "cshell" Functions
+* Functions in the provided code
 
 * How to get DC-shells created by the least-squares fit (LSF), the support vector machine (SVM), and the exact volume computation method 
 
